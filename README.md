@@ -22,6 +22,7 @@ Meine Repositories sind keine isolierten Einzelübungen, sondern greifen wie im 
 | **[ps-hyperv-ad-lab](https://github.com/behrend1998/ps-hyperv-ad-lab)** | Hyper-V · AD DS | Vollautomatisiertes Testlabor (interner vSwitch, NAT, Gen-2 VMs, AD/DNS/DHCP, AGDLP & GPO) |
 | **[ps-nis2-endpoint-audit](https://github.com/behrend1998/ps-nis2-endpoint-audit)** | Security · NIS-2 | Technischer Quick-Check für 12 NIS-2-Kontrollen (Art. 21 Abs. 2) inkl. Score, HTML-/CSV-/JSON-Nachweis |
 | **[ps-backup-verify](https://github.com/behrend1998/ps-backup-verify)** | Backup · NIS-2 | ZIP-Backup mit SHA-256-Manifest, automatischem Restore-Test & Retention-Management |
+| **[azure-opentofu-fileserver](https://github.com/behrend1998/azure-opentofu-fileserver)** | Azure · OpenTofu (IaC) | Privater HTTPS-/WebDAV-Fileserver auf Azure Container Apps, Azure Files & Key Vault inkl. PowerShell-Deployment |
 | **[ai-log-analyzer](https://github.com/behrend1998/ai-log-analyzer)** | Python · Lokale KI | Wertet JSON-Reports aus `ps-client-diagnostics` & `ps-nis2-endpoint-audit` **100 % offline via Ollama** + DSGVO-Filter aus |
 
 ---
