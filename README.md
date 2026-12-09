@@ -1,7 +1,14 @@
 # Hallo, ich bin Jan Behrend 👋
 
-**Angehender Fachinformatiker für Systemintegration (FISI)** aus Hamburg.  
-Hier sammle ich meine Lern- und Praxisprojekte aus der Umschulung und dem Selbststudium – mit Fokus auf **Windows-Administration**, **Microsoft 365 (Intune, Entra ID, Defender / MD-102)**, **Informationssicherheit (BSI-Grundschutz & NIS-2)** sowie **lokale KI-Werkzeuge (Ollama)**.
+**Angehender Fachinformatiker für Systemintegration (FISI)** aus Hamburg.
+
+### 💡 Warum ich diese Projekte baue
+Mir reicht es nicht, IT-Themen im Unterricht nur auf Folien zu lesen – ich will verstehen, **wie Systeme wirklich unter der Haube funktionieren**, und Dinge selbst zum Laufen bringen. Durch meine bisherige Berufserfahrung im Kundenservice, im Schichtbetrieb und bei handwerklichen Projekten bin ich es gewohnt, **strukturiert anzupacken, Verantwortung zu übernehmen und Probleme pragmatisch zu lösen**.
+
+Genau das verbinde ich hier auf GitHub:
+* **Aus der Support-Praxis gedacht:** Wenn ein Arbeitsplatz hakt, braucht man schnelle, klare Fakten – daraus entstanden `ps-client-diagnostics` und `ps-intune-entra-toolkit`.
+* **Infrastruktur von Grund auf verstehen:** Vom PC-Eigenbau über mein eigenes Hyper-V-Testlabor (`ps-hyperv-ad-lab`) bis zur Cloud mit OpenTofu (`azure-opentofu-fileserver`).
+* **Verlässlichkeit & Sicherheit ernst nehmen:** Im Kraftsport wie in der IT zählen Disziplin und saubere Grundlagen – deshalb beschäftige ich mich intensiv mit **BSI-Grundschutz, BCM 200-4, NIS-2**, getesteten Backups (`ps-backup-verify`) und **lokaler KI mit Ollama** (`ai-log-analyzer`, `m365-dot-companion`), bei der sensible Daten im eigenen Netz bleiben.
 
 ![PowerShell](https://img.shields.io/badge/PowerShell-5.1%20%7C%207%2B-5391FE?logo=powershell&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white)
