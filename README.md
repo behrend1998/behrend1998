@@ -26,6 +26,7 @@ Viele der Skripte bauen aufeinander auf und orientieren sich an den Grundwerten 
 | Projekt | Bereich | Praxisnutzen (orientiert an BSI- & FISI-Standards) |
 | :--- | :--- | :--- |
 | **[ai-log-analyzer](https://github.com/behrend1998/ai-log-analyzer)** | Python · Lokale KI | Wertet JSON-Berichte aus Diagnose & Audit **100 % offline über Ollama** aus – mit Datenminimierung (Anonymisierung) & Prüfung durch den Administrator |
+| **[azure-networking-labs](https://github.com/behrend1998/azure-networking-labs)** | Azure · Bicep & CLI | Praxis-Labs für Azure Load Balancer, NGINX-Webserver, VM-Snapshots & deklarative Bicep-Vorlagen (AZ-104) |
 | **[azure-opentofu-fileserver](https://github.com/behrend1998/azure-opentofu-fileserver)** | Azure · OpenTofu (IaC) | Privater HTTPS-/WebDAV-Dateiserver auf Azure Container Apps, Azure Files & Key Vault inkl. PowerShell-Deployment |
 | **[m365-dot-companion](https://github.com/behrend1998/m365-dot-companion)** | Python · M365 & Ollama | Lokale Desktop-Web-App mit Microsoft-Graph-Anbindung, expliziter Geräte-Zugriffskontrolle & lokalem KI-Assistenten |
 | **[ps-backup-verify](https://github.com/behrend1998/ps-backup-verify)** | Datensicherung · BCM | Automatisierte Datensicherung mit **Integritätsprüfung (SHA-256)**, regelmäßigem **Wiederherstellungstest** & Aufbewahrungsfristen (BSI 200-4 / CON.3) |
